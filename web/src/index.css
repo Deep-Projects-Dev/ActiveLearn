@@ -1,0 +1,182 @@
+html, body, #root {
+  min-height: 100dvh;
+  width: 100dvw;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+
+  user-select: none;
+  -moz-user-select: none;
+}
+
+/* Palette */
+
+/* ========================================
+   ActiveLearn — Theme System
+   ======================================== */
+
+/* 01. Warm — Default Light */
+
+:root,
+:root[data-theme="warm"] {
+    color-scheme: light;
+
+    --text: #44372F;
+    --text-muted: #75665A;
+
+    --background: #F7F3EB;
+    --surface: #FFFFFF;
+    --surface-hover: #F3EADF;
+
+    --border: #E3D9CA;
+
+    --primary: #A85F43;
+    --secondary: #89977A;
+    --accent: #E9C982;
+
+    --success: #54805B;
+    --warning: #B47A2E;
+    --error: #B9534B;
+    --info: #637F94;
+
+    --focus: #C9795B;
+    --shadow: 68 55 47;
+}
+
+/* 02. Light — Neutral */
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --text: #252923;
+    --text-muted: #62675F;
+
+    --background: #FAFAF7;
+    --surface: #FFFFFF;
+    --surface-hover: #F2F3EF;
+
+    --border: #E0E3DD;
+
+    --primary: #647467;
+    --secondary: #A2A99A;
+    --accent: #D6B77A;
+
+    --success: #43805B;
+    --warning: #A9792C;
+    --error: #B64E4E;
+    --info: #547C99;
+
+    --focus: #647467;
+    --shadow: 37 41 35;
+}
+
+/* 03. Gray — Monochromatic */
+
+:root[data-theme="gray"] {
+    color-scheme: light;
+
+    --text: #292D32;
+    --text-muted: #646A70;
+
+    --background: #F1F2F3;
+    --surface: #FFFFFF;
+    --surface-hover: #F3F4F5;
+
+    --border: #D5D9DD;
+
+    --primary: #555F69;
+    --secondary: #858D96;
+    --accent: #A4ADB5;
+
+    --success: #527A61;
+    --warning: #967443;
+    --error: #A85858;
+    --info: #5C758A;
+
+    --focus: #697681;
+    --shadow: 41 45 50;
+}
+
+/* 04. Dark — Default Dark */
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --text: #F1F0E9;
+    --text-muted: #B6BBB4;
+
+    --background: #191D1B;
+    --surface: #252B27;
+    --surface-hover: #343D36;
+
+    --border: #39423B;
+
+    --primary: #D6A46B;
+    --secondary: #89977A;
+    --accent: #C9795B;
+
+    --success: #91BD91;
+    --warning: #E2B66D;
+    --error: #E28A80;
+    --info: #91B5CD;
+
+    --focus: #D6A46B;
+    --shadow: 0 0 0;
+}
+
+/* 05. Automatic Device Preference
+   No explicit theme = system preference.
+   Light device = Warm.
+   Dark device = Dark.
+*/
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+        color-scheme: dark;
+
+        --text: #F1F0E9;
+        --text-muted: #B6BBB4;
+
+        --background: #191D1B;
+        --surface: #252B27;
+        --surface-hover: #343D36;
+
+        --border: #39423B;
+
+        --primary: #D6A46B;
+        --secondary: #89977A;
+        --accent: #C9795B;
+
+        --success: #91BD91;
+        --warning: #E2B66D;
+        --error: #E28A80;
+        --info: #91B5CD;
+
+        --focus: #D6A46B;
+        --shadow: 0 0 0;
+    }
+}
+
+/* ========================================
+   Shared Theme Utilities
+   ======================================== */
+
+body {
+    color: var(--text);
+    background-color: var(--background);
+}
+
+::selection {
+    color: var(--background);
+    background-color: var(--primary);
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+}
+
+.surface-shadow {
+    box-shadow: 0 4px 16px rgb(var(--shadow) / 8%);
+}
