@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <rect width="1024" height="1024" fill="#C9795B" fill-rule="evenodd" />
+    <path d="M441.01721 0L0 882.03455L46.513535 882.03455L177.43842 612.85889L346.69809 612.85889L346.69809 882.03455L441.01721 882.24823L441.01721 0ZM346.69809 551.70221L346.69809 264.86871L207.18457 551.70221L346.69809 551.70221Z" fill="#E9DFCF" fill-rule="evenodd" transform="translate(119 71)" />
+    <path d="M0 0.92590332L303 0L303 71L0 71L0 0.92590332Z" fill="#E9DFCF" fill-rule="evenodd" transform="translate(570 882)" />
+  </g>
+</svg>

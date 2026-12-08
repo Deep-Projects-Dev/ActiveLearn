@@ -1,0 +1,665 @@
+
+/* =========================================
+   ACTIVELEARN — HOMEPAGE
+   ========================================= */
+
+.home {
+  min-height: 100vh;
+  overflow: hidden;
+  color: var(--text);
+  background: var(--background);
+}
+
+.home main {
+  width: 100%;
+}
+
+.home a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home button {
+  font: inherit;
+}
+
+.home-brand-logo {
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}
+
+/* =========================================
+   SHARED TYPOGRAPHY
+   ========================================= */
+
+.home .eyebrow {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+}
+
+.home h1,
+.home h2,
+.home h3,
+.home p {
+  margin-top: 0;
+}
+
+.home h1,
+.home h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.home h1 em,
+.home h2 em {
+  color: var(--primary);
+  font-weight: 400;
+}
+
+.home-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 180ms ease;
+}
+
+.home-text-link:hover {
+  color: var(--primary);
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.home-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 3rem;
+  width: min(1180px, calc(100% - 64px));
+  min-height: 570px;
+  margin: 0 auto;
+  padding: 5rem 0 4rem;
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+}
+
+.home-hero-content h1 {
+  margin: 1.5rem 0;
+  font-size: clamp(3.5rem, 6.5vw, 6.3rem);
+  line-height: 0.99;
+}
+
+.home-hero-content > p {
+  max-width: 480px;
+  margin-bottom: 2rem;
+  color: var(--text-muted);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.home-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 2.5rem;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.home-note-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--secondary);
+}
+
+/* =========================================
+   HERO ARTWORK
+   ========================================= */
+
+.home-hero-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 390px;
+  isolation: isolate;
+}
+
+.art-orbit {
+  position: absolute;
+  width: min(75%, 330px);
+  aspect-ratio: 1;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  transform: rotate(-25deg) scaleX(1.35);
+}
+
+.orbit-two {
+  transform: rotate(55deg) scaleX(1.35);
+}
+
+.art-circle {
+  display: grid;
+  place-items: center;
+  width: 190px;
+  aspect-ratio: 1;
+  border-radius: 48% 52% 58% 42% / 44% 43% 57% 56%;
+  background: var(--accent);
+  color: var(--text);
+  box-shadow: 0 25px 70px rgb(68 55 47 / 12%);
+  transform: rotate(-8deg);
+}
+
+.art-circle span {
+  font-family: Georgia, serif;
+  font-size: 7rem;
+  font-weight: 400;
+  transform: rotate(8deg);
+}
+
+.art-spark {
+  position: absolute;
+  color: var(--primary);
+}
+
+.spark-one {
+  top: 15%;
+  right: 19%;
+  font-size: 3.5rem;
+}
+
+.spark-two {
+  bottom: 17%;
+  left: 17%;
+  color: var(--secondary);
+  font-size: 2.5rem;
+}
+
+.spark-three {
+  top: 34%;
+  left: 12%;
+  font-size: 4rem;
+}
+
+.art-caption {
+  position: absolute;
+  right: 7%;
+  bottom: 9%;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+/* =========================================
+   SEARCH SECTION
+   ========================================= */
+
+.home-search-section {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 3rem;
+  width: min(1180px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+  border-top: 1px solid var(--border);
+}
+
+.home-search-section h2 {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.home-search-section > :last-child {
+  width: 100%;
+}
+
+/* =========================================
+   GENERAL SECTIONS
+   ========================================= */
+
+.home-section,
+.home-discoveries {
+  width: min(1180px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 4rem 0 5rem;
+}
+
+.home-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.home-section-heading h2 {
+  margin: 0.55rem 0 0;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+}
+
+/* =========================================
+   SUBJECT CARDS
+   ========================================= */
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.subject-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 230px;
+  padding: 1.5rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 14px 35px rgb(68 55 47 / 8%);
+}
+
+.subject-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--surface-hover);
+  color: var(--primary);
+  font-size: 1.7rem;
+}
+
+.subject-card h3 {
+  margin: 1.5rem 0 0.45rem;
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+}
+
+.subject-card p {
+  max-width: 220px;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.87rem;
+  line-height: 1.6;
+}
+
+.subject-arrow {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  transition: transform 180ms ease;
+}
+
+.subject-card:hover .subject-arrow {
+  transform: translate(3px, -3px);
+}
+
+.science .subject-icon {
+  background: #e9eee3;
+  color: #667b55;
+}
+
+.technology .subject-icon {
+  background: #e5ebef;
+  color: #637f94;
+}
+
+.mathematics .subject-icon {
+  background: #f3ead8;
+  color: #a17b3d;
+}
+
+.humanities .subject-icon {
+  background: #f1e5e1;
+  color: #a85f43;
+}
+
+/* =========================================
+   DISCOVERIES
+   ========================================= */
+
+.home-discoveries {
+  padding-top: 4rem;
+  padding-bottom: 6rem;
+  border-top: 1px solid var(--border);
+}
+
+.discovery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.discovery-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.discovery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgb(68 55 47 / 8%);
+}
+
+.discovery-art {
+  display: grid;
+  place-items: center;
+  min-height: 185px;
+  background: var(--surface-hover);
+}
+
+.discovery-art span {
+  color: var(--primary);
+  font-family: Georgia, serif;
+  font-size: 5rem;
+}
+
+.discovery-content {
+  padding: 1.5rem;
+}
+
+.discovery-content h3 {
+  margin: 0.75rem 0;
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.discovery-content > p {
+  min-height: 72px;
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.discovery-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+/* =========================================
+   COMMUNITY CTA
+   ========================================= */
+
+.home-community {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 5rem;
+  padding: 6rem 2rem;
+  overflow: hidden;
+  background: var(--surface-hover);
+  text-align: center;
+}
+
+.home-community h2 {
+  margin: 1.25rem 0;
+  font-size: clamp(2.8rem, 5.5vw, 4.8rem);
+  line-height: 1.05;
+}
+
+.home-community > p {
+  max-width: 550px;
+  margin-bottom: 2rem;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.home-community .home-hero-actions {
+  justify-content: center;
+}
+
+.community-decoration {
+  position: absolute;
+  top: 1rem;
+  right: 12%;
+  color: var(--accent);
+  font-size: 7rem;
+  opacity: 0.7;
+}
+
+.home-community::before {
+  position: absolute;
+  bottom: -100px;
+  left: -80px;
+  width: 230px;
+  height: 230px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  content: "";
+}
+
+/* =========================================
+   RESPONSIVE — TABLETS
+   ========================================= */
+
+@media (max-width: 900px) {
+  .home-hero {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 1rem;
+    min-height: 490px;
+  }
+
+  .home-hero-content h1 {
+    font-size: clamp(3.2rem, 7vw, 5rem);
+  }
+
+  .art-circle {
+    width: 145px;
+  }
+
+  .art-circle span {
+    font-size: 5.5rem;
+  }
+
+  .subject-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .discovery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .discovery-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* =========================================
+   RESPONSIVE — MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+  .home-hero,
+  .home-search-section,
+  .home-section,
+  .home-discoveries {
+    width: calc(100% - 36px);
+  }
+
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 4rem 0 2rem;
+  }
+
+  .home-hero-content h1 {
+    font-size: clamp(3.3rem, 14vw, 5rem);
+  }
+
+  .home-hero-content > p {
+    font-size: 0.98rem;
+  }
+
+  .home-hero-art {
+    min-height: 300px;
+  }
+
+  .art-circle {
+    width: 140px;
+  }
+
+  .art-circle span {
+    font-size: 5rem;
+  }
+
+  .art-orbit {
+    width: 65%;
+  }
+
+  .home-search-section {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 2.5rem 0;
+  }
+
+  .home-section,
+  .home-discoveries {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .home-section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .home-section-heading h2 {
+    font-size: 2.3rem;
+  }
+
+  .subject-grid {
+    gap: 0.75rem;
+  }
+
+  .subject-card {
+    min-height: 205px;
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .subject-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .subject-card p {
+    font-size: 0.8rem;
+  }
+
+  .subject-arrow {
+    top: 1rem;
+    right: 1rem;
+  }
+
+  .discovery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discovery-card:last-child {
+    grid-column: auto;
+  }
+
+  .discovery-art {
+    min-height: 150px;
+  }
+
+  .discovery-content > p {
+    min-height: auto;
+  }
+
+  .home-community {
+    margin-bottom: 2rem;
+    padding: 4rem 1.25rem;
+  }
+
+  .home-community h2 {
+    font-size: 3rem;
+  }
+
+  .home-community > p {
+    font-size: 0.9rem;
+  }
+
+  .community-decoration {
+    top: 0.5rem;
+    right: 5%;
+    font-size: 4rem;
+  }
+
+  .home-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY & MOTION
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .home *,
+  .home *::before,
+  .home *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
